@@ -22,6 +22,10 @@ B) type: git help <git command here> : to open a new page with the full descript
 
 *Git/Command line activity start*
 BASH commands to control, navigate, and move files and directories (ie folders) on your computer.
+
+
+
+THESE ARE COMMAND LINE COMMAND NOT GIT COMMANDS!!!
 1. Print your current working directory (tells you what directory (ie folder) you are on): pwd
 2. Print what is in the directory your are currently working in: dir
 3. Change to your home directory: cd ~
