@@ -1,3 +1,4 @@
+Check this out first: https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html
 Homework
 
 -Everyone must read "common questions" on Mozilla Developer Network's "Learn Web Development" guide for homework: 
